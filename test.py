@@ -8,3 +8,8 @@
 # # print(list)
 # list.pop(8)
 # print(list)
+
+# git init 
+# git add file name or add .
+# git commit -m "message"
+
